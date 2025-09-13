@@ -1,6 +1,6 @@
-Welcome to the AtomDB wiki!
+Welcome to the DataStore4J's wiki!
 
-AtomDB is a fast Key-Value Data Store, based Log-structured tree model 
+A thread-safe, high-performance key-value database built on an LSM-tree architecture, inspired by LevelDB
 
 [Internals](https://github.com/theuntamed839/DataStore4J/wiki/DataStore4J-Internals)
 [SST File Structure](https://github.com/theuntamed839/AtomDB/wiki/SST-Structure)
