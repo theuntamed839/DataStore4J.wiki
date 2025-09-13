@@ -37,6 +37,7 @@ The end section contains the following:
 Each Pointer contains the position of the cluster start and the first key in the cluster.
 
 ### Cluster structure
+```text
 _____________________________________
 |1st Key checksum                   | All stored as long (8 bytes each)
 |2nd Key checksum                   |
@@ -56,11 +57,13 @@ _____________________________________
 |...                                |
 |Compressed KV-Pair n               |
 -------------------------------------
+```
 Since each key–value (KV) pair can vary in size, we need to know how much data to read for each entry.
 To achieve this, we store the start file position of the nth KV pair along with the start file position of the (n+1)th KV pair.
 This is why there are n+1 file positions for n KV pairs.
 
 ## Structure of a KV Pair
+```text
 _________________________________________
 |Key length - common prefix length      | Int 
 |Key (from common prefix onwards)       | n Bytes
@@ -68,4 +71,5 @@ _________________________________________
 |Value length                           | Int
 |Value                                  | n Bytes
 -----------------------------------------
+```
 For deleted keys, only the key and the tombstone marker are stored — the value is omitted.
