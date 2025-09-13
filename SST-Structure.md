@@ -62,6 +62,8 @@ Since each key–value (KV) pair can vary in size, we need to know how much data
 To achieve this, we store the start file position of the nth KV pair along with the start file position of the (n+1)th KV pair.
 This is why there are n+1 file positions for n KV pairs.
 
+If the number of key-value pairs in a cluster is less then the specified size, we store dummy data for checksums and locations. This ensures that the size of these two fields remains fixed.
+
 #### Structure of a KV Pair
 ```text
 -----------------------------------------
