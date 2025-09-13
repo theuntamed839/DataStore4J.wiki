@@ -1,6 +1,6 @@
 Welcome to the DataStore4J's wiki!
 
-A thread-safe, high-performance key-value database built on an LSM-tree architecture, inspired by LevelDB
+A thread-safe, high-performance key-value data store built on an LSM-tree architecture, inspired by LevelDB
 
 [Internals](https://github.com/theuntamed839/DataStore4J/wiki/DataStore4J-Internals)
 
