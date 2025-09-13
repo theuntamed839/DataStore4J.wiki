@@ -62,7 +62,7 @@ Since each key–value (KV) pair can vary in size, we need to know how much data
 To achieve this, we store the start file position of the nth KV pair along with the start file position of the (n+1)th KV pair.
 This is why there are n+1 file positions for n KV pairs.
 
-## Structure of a KV Pair
+#### Structure of a KV Pair
 ```text
 -----------------------------------------
 |Key length - common prefix length      | Int 
