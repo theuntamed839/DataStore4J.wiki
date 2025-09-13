@@ -38,7 +38,7 @@ Each Pointer contains the position of the cluster start and the first key in the
 
 ### Cluster structure
 ```text
-_____________________________________
+-------------------------------------
 |1st Key checksum                   | All stored as long (8 bytes each)
 |2nd Key checksum                   |
 |...                                |
@@ -64,7 +64,7 @@ This is why there are n+1 file positions for n KV pairs.
 
 ## Structure of a KV Pair
 ```text
-_________________________________________
+-----------------------------------------
 |Key length - common prefix length      | Int 
 |Key (from common prefix onwards)       | n Bytes
 |isTomeStone Marker                     | Byte
