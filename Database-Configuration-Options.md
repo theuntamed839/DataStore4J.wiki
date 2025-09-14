@@ -1,4 +1,4 @@
-## Database Configuration Options
+## Database Configuration Options (Experimental)
 
 1. `dbOptions.setKeyValueCacheSize()`: This option sets the maximum size for the in-memory key-value cache.
 A larger cache can significantly speed up searches for frequently accessed keys by reducing the need for disk reads. The default value is 100MB.
