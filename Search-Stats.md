@@ -1,4 +1,4 @@
-## Search Statistics
+## Search Statistics (Experimental)
 This class provides insights into the performance and behavior of search operations within the database.
 It is currently under active development and should not be considered a final source of truth.
 
