@@ -10,3 +10,4 @@ For example if we set it to 20, then 5% of keys will stay in memory. If we set i
    2. `DBConstant.COMPRESSION_TYPE.NONE`
    3. `DBConstant.COMPRESSION_TYPE.SNAPPY`
 4. `dbOptions.setComparator()`: While not currently implemented, this option is designed to allow developers to set a custom comparator for keys in the future.
+5. `dbOptions.disallowUseOfMMap()`: This option disables the usage of Memory Mapped Files and uses FileChannel instead to perform IO, with this mode the DB is compatible with FileSystems like [JIMFS](https://github.com/google/jimfs) which allows the whole database to be in memory, helpful for testing and simulation
