@@ -70,5 +70,5 @@ Caching optimizations:
 ### Features & Design Notes
 DataStore4J leverages memory-mapped files for efficient OS-level management of file I/O and uses FileChannel-based I/O for direct access to disk data.
 
-In-memory execution support: By leveraging java.nio and libraries like [JIMFS](https://github.com/google/jimfs), DataStore4J can operate entirely in memory.
+In-memory execution support: By leveraging java.nio and libraries like [JIMFS](https://github.com/google/jimfs), DataStore4J can operate entirely in memory. For this, we need to disable the mmap usage with `opt.disallowUseOfMMap();`, its an experimental feature as of now.
 This capability emerged as a byproduct of development and is particularly useful for testing.
