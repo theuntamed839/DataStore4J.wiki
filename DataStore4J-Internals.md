@@ -1,5 +1,5 @@
 ## DataStore4J Internals
-DataStore4J is inspired by LevelDB and RocksDB, utilizing a Log-Structured Merge-Tree (LSM Tree) design.
+DataStore4J is inspired by LevelDB, utilizing a Log-Structured Merge-Tree (LSM Tree) design.
 Below is an overview of its core components and their interactions.
 
 ### Write Ahead Log (WAL)
